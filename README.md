@@ -106,7 +106,6 @@ The following certifications represent my active credentials and prior formal cy
 - **Issuing Organization:** CompTIA
 - **Date Earned:** November 2026
 - **Status:** Active
-- **Score:** 785 / 900
 
 CySA+ validates the analyst-focused knowledge I am applying in security monitoring, vulnerability management, incident response, and evidence-based investigation. It is the current foundation for my defensive-security portfolio work.
 
