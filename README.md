@@ -1,5 +1,8 @@
 ## Who I Am
 
+> **Career snapshot:** I earned CompTIA CySA+ (CS0-003) in November 2026 and CompTIA Security+ (SY0-701) in December 2026. I am now building practical portfolio evidence and preparing for CompTIA Network+ (N10-009).
+
+
 My name is Brian Baumgartl. I am an Air Force Veteran, experienced healthcare administrator, and aspiring Cybersecurity Analyst.
 
 Throughout my career, I have developed strengths in leadership, analytics, problem-solving, documentation, and process improvement. After more than 20 years in healthcare administration, I decided to pursue a long-standing passion for cybersecurity and technology.
@@ -80,6 +83,9 @@ Applied data-analysis and reporting skills to sales, inventory, pricing, custome
 - Completed IBM SkillsBuild training in generative AI, AI agents, prompt engineering, and Retrieval-Augmented Generation
 - Earned verified IBM SkillsBuild digital credentials through Credly
 - Established a long-term cybersecurity roadmap
+- Passed CompTIA CySA+ (CS0-003) in November 2026
+- Passed CompTIA Security+ (SY0-701) in December 2026
+- Set CompTIA Network+ (N10-009) as the next certification focus
 
 ## Certifications & Credentials
 
@@ -87,11 +93,30 @@ The following certifications represent my active credentials and prior formal cy
 
 | Certification | Issuing Organization | Date Earned | Status |
 |---|---|---:|---|
+| CompTIA CySA+ (CS0-003) | CompTIA | November 2026 | Active |
+| CompTIA Security+ (SY0-701) | CompTIA | December 2026 | Active |
 | ITIL 4 Foundation in IT Service Management | PeopleCert | November 2025 | Active — renew by November 2028 |
 | Microsoft Certified: Power BI Data Analyst Associate (PL-300) | Microsoft | May 2023 | Expired — maintained through May 2026 |
 | CompTIA Security+ (SY0-601) | CompTIA | May 2022 | Expired |
 | Certified Ethical Hacker (CEH v11) | EC-Council | June 2022 | Expired |
 | Splunk Core Certified User | Splunk | July 2022 | Expired |
+
+### CompTIA CySA+ (CS0-003)
+
+- **Issuing Organization:** CompTIA
+- **Date Earned:** November 2026
+- **Status:** Active
+- **Score:** 785 / 900
+
+CySA+ validates the analyst-focused knowledge I am applying in security monitoring, vulnerability management, incident response, and evidence-based investigation. It is the current foundation for my defensive-security portfolio work.
+
+### CompTIA Security+ (SY0-701)
+
+- **Issuing Organization:** CompTIA
+- **Date Earned:** December 2026
+- **Status:** Active
+
+Security+ validates current foundational knowledge across threats, architecture, identity and access management, security operations, governance, risk, and cryptography. This newer certification renews and builds on my earlier SY0-601 credential.
 
 ### ITIL 4 Foundation in IT Service Management
 
